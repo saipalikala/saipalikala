@@ -1,61 +1,53 @@
-# Hi 👋, I'm Sai Palikala  
+# Hi 👋, I'm Sai Palikala
 
-💻 Full Stack Developer (MERN)  
-🚀 Built MotoPark — a production e-commerce platform  
-🎯 Focused on DSA, System Design & Backend Development  
+💻 Full-Stack Developer (MERN) | AI/LLM-Integrated Web Apps
 
----
+🚀 Shipped MotoPark — a production e-commerce platform serving 22,000+ monthly API requests
 
-## 💡 About Me  
+🎓 Final-year B.Tech CSE student at GITAM University, Visakhapatnam (2026)
 
-- 🔭 Currently working on MotoPark and improving DSA  
-- 👯 Looking to collaborate on real-world full-stack projects  
-- 🤝 Interested in backend optimization and system design  
-- 🌱 Learning DSA, system design, and scalable backend systems  
-- 💬 Ask me about React, Node.js, APIs, MongoDB  
-- ⚡ I enjoy building real projects more than just theory  
+## 💡 About Me
 
----
+🔭 Currently building and refining MotoPark and MotoBuddy, its AI shopping assistant
 
-## 🚀 Featured Project  
+🧠 Grounded MotoBuddy's responses in live MongoDB data using semantic search and tool-calling, instead of static or hallucinated answers
 
-### 🚗 MotoPark — Full-Stack E-Commerce Platform  
-🔗 https://motoparkvizag.in  
+👯 Open to collaborating on full-stack or AI-integrated web projects
 
-- Built using React, Node.js, Express, MongoDB  
-- Integrated Razorpay payments & Cloudinary image storage  
-- Implemented JWT auth + OTP login system  
-- Optimized performance (LCP, CLS, API calls)  
-- Deployed on Vercel + Render  
+🤝 Interested in backend optimization, system design, and LLM application architecture
 
----
+🌱 Learning DSA, system design, and scalable backend systems
 
-## 🛠️ Tech Stack  
+💬 Ask me about React, Node.js, Express, MongoDB, REST APIs, LLM tool-calling
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+📍 Open to relocation: Visakhapatnam, Hyderabad, Bangalore, Remote
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+## 🚀 Featured Project
 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+### 🚗 MotoPark — Production E-Commerce Platform + MotoBuddy AI Assistant
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+🔗 Live: https://motoparkvizag.in
 
-## 🌐 Connect with Me  
+💻 Code: https://github.com/saipalikala/motoparkvizag
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/palikalasai/)  
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saipalikala.dev@gmail.com)  
+Architected and independently shipped a full-stack MERN e-commerce platform serving 22,000+ monthly API requests.
 
----
+Engineered 22 Mongoose models with compound indexes and atomic operations to prevent overselling under concurrent checkout.
 
-## 📈 GitHub Stats  
+Built JWT-based authentication, role-gated authorization, and secure Razorpay payments with HMAC verification and idempotent webhook handling.
 
-![Stats](https://github-readme-stats.vercel.app/api?username=saipalikala&show_icons=true&theme=dark)  
+Built MotoBuddy, a tool-calling AI shopping assistant with six function-calling tools, semantic product search via MongoDB Atlas Vector Search, and a provider-agnostic LLM layer (Gemini/OpenAI).
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saipalikala&layout=compact&theme=dark)
+Deployed on Vercel (frontend) and Railway (backend), with Cloudinary for media storage.
+
+## 🛠️ Tech Stack
+
+React 19, Node.js, Express, MongoDB, Mongoose, Razorpay, Vercel, Railway, Cloudinary, OpenAI/Gemini APIs, MongoDB Atlas Vector Search
+
+## 🌐 Connect with Me
+
+LinkedIn: https://www.linkedin.com/in/palikalasai
+
+MotoPark Live: https://motoparkvizag.in
+
+MotoPark Source: https://github.com/saipalikala/motoparkvizag
